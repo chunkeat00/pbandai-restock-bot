@@ -7,7 +7,7 @@
       "flags": [
         "PRE-ORDER CLOSED"
       ],
-      "last_seen": "2026-12-04T02:48:08+00:00",
+      "last_seen": "2026-12-17T16:18:16+00:00",
       "present": false,
       "price": "AU$148.00",
       "region": "au",
@@ -31,7 +31,7 @@
       "flags": [
         "PRE-ORDER CLOSED"
       ],
-      "last_seen": "2026-12-04T02:48:08+00:00",
+      "last_seen": "2026-12-17T16:18:16+00:00",
       "present": false,
       "price": "AU$110.00",
       "region": "au",
@@ -41,9 +41,9 @@
     "sg:A2866726003": {
       "first_seen": "2026-10-06T03:21:58+00:00",
       "flags": [
-        "PRE-ORDER"
+        "PRE-ORDER CLOSED"
       ],
-      "last_seen": "2026-10-09T02:17:21+00:00",
+      "last_seen": "2026-12-17T16:18:16+00:00",
       "present": false,
       "price": "SG$163.00",
       "region": "sg",
@@ -53,9 +53,9 @@
     "sg:A2870005001": {
       "first_seen": "2026-10-22T02:47:23+00:00",
       "flags": [
-        "PRE-ORDER"
+        "PRE-ORDER CLOSED"
       ],
-      "last_seen": "2026-10-31T11:17:54+00:00",
+      "last_seen": "2026-12-17T16:18:16+00:00",
       "present": false,
       "price": "SG$71.00",
       "region": "sg",
@@ -77,9 +77,9 @@
     "sg:A2904536001": {
       "first_seen": "2026-10-07T03:24:29+00:00",
       "flags": [
-        "PRE-ORDER"
+        "PRE-ORDER CLOSED"
       ],
-      "last_seen": "2026-11-12T03:17:25+00:00",
+      "last_seen": "2026-12-17T16:18:16+00:00",
       "present": false,
       "price": "SG$240.00",
       "region": "sg",
@@ -89,9 +89,9 @@
     "sg:A2907986001": {
       "first_seen": "2026-11-12T03:17:25+00:00",
       "flags": [
-        "PRE-ORDER"
+        "PRE-ORDER CLOSED"
       ],
-      "last_seen": "2026-11-12T03:17:25+00:00",
+      "last_seen": "2026-12-17T16:18:16+00:00",
       "present": false,
       "price": "SG$230.00",
       "region": "sg",
@@ -101,10 +101,10 @@
     "sg:A2909282001": {
       "first_seen": "2026-11-12T03:17:25+00:00",
       "flags": [
-        "PRE-ORDER"
+        "PRE-ORDER CLOSED"
       ],
-      "last_seen": "2026-12-04T02:48:08+00:00",
-      "present": true,
+      "last_seen": "2026-12-17T16:18:16+00:00",
+      "present": false,
       "price": "SG$573.00",
       "region": "sg",
       "title": "PORTRAIT.OF.PIRATES ONE PIECE “ELB-MAXIMUM”LOKI",
@@ -113,9 +113,9 @@
     "sg:A2912578001": {
       "first_seen": "2026-10-07T03:24:29+00:00",
       "flags": [
-        "PRE-ORDER"
+        "PRE-ORDER CLOSED"
       ],
-      "last_seen": "2026-10-09T16:17:20+00:00",
+      "last_seen": "2026-12-17T16:18:16+00:00",
       "present": false,
       "price": "SG$53.00",
       "region": "sg",
@@ -125,9 +125,9 @@
     "sg:A2913346001": {
       "first_seen": "2026-10-07T03:24:29+00:00",
       "flags": [
-        "PRE-ORDER"
+        "PRE-ORDER CLOSED"
       ],
-      "last_seen": "2026-10-09T16:17:20+00:00",
+      "last_seen": "2026-12-17T16:18:16+00:00",
       "present": false,
       "price": "SG$91.00",
       "region": "sg",
@@ -137,10 +137,10 @@
     "sg:A2918589001": {
       "first_seen": "2026-11-23T03:18:07+00:00",
       "flags": [
-        "PRE-ORDER"
+        "PRE-ORDER CLOSED"
       ],
-      "last_seen": "2026-12-04T02:48:08+00:00",
-      "present": true,
+      "last_seen": "2026-12-17T16:18:16+00:00",
+      "present": false,
       "price": "SG$211.00",
       "region": "sg",
       "title": "PORTRAIT.OF.PIRATES ONE PIECE \"ELEVATED BOOST\" NAMI",
@@ -149,9 +149,9 @@
     "sg:A2922123001": {
       "first_seen": "2026-11-12T03:17:25+00:00",
       "flags": [
-        "PRE-ORDER"
+        "PRE-ORDER CLOSED"
       ],
-      "last_seen": "2026-11-12T03:17:25+00:00",
+      "last_seen": "2026-12-17T16:18:16+00:00",
       "present": false,
       "price": "SG$64.00",
       "region": "sg",
@@ -161,9 +161,9 @@
     "sg:AZ005736001": {
       "first_seen": "2026-08-27T03:24:11+00:00",
       "flags": [
-        "PRE-ORDER"
+        "PRE-ORDER CLOSED"
       ],
-      "last_seen": "2026-10-09T02:47:22+00:00",
+      "last_seen": "2026-12-17T16:18:16+00:00",
       "present": false,
       "price": "SG$118.00",
       "region": "sg",
@@ -173,9 +173,9 @@
     "sg:AZ005737001": {
       "first_seen": "2026-08-27T03:24:11+00:00",
       "flags": [
-        "PRE-ORDER"
+        "PRE-ORDER CLOSED"
       ],
-      "last_seen": "2026-10-09T02:47:22+00:00",
+      "last_seen": "2026-12-17T16:18:16+00:00",
       "present": false,
       "price": "SG$118.00",
       "region": "sg",
@@ -184,5 +184,5 @@
     }
   },
   "schema": 3,
-  "updated_at": "2026-12-04T02:48:08+00:00"
+  "updated_at": "2026-12-17T16:18:16+00:00"
 }
