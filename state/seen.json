@@ -31,7 +31,7 @@
       "flags": [
         "PRE-ORDER"
       ],
-      "last_seen": "2026-12-23T03:48:00+00:00",
+      "last_seen": "2026-12-24T06:48:12+00:00",
       "present": true,
       "price": "AU$150.00",
       "region": "au",
@@ -79,8 +79,8 @@
       "flags": [
         "PRE-ORDER"
       ],
-      "last_seen": "2026-12-04T01:48:09+00:00",
-      "present": false,
+      "last_seen": "2026-12-24T06:48:12+00:00",
+      "present": true,
       "price": "SG$106.00",
       "region": "sg",
       "title": "LUFFY’s ONE PIECE × NBA 1/8 -ALL NBA TEAMS-",
@@ -175,7 +175,7 @@
       "flags": [
         "PRE-ORDER"
       ],
-      "last_seen": "2026-12-23T03:48:00+00:00",
+      "last_seen": "2026-12-24T06:48:12+00:00",
       "present": true,
       "price": "SG$72.00",
       "region": "sg",
@@ -208,5 +208,5 @@
     }
   },
   "schema": 3,
-  "updated_at": "2026-12-23T03:48:02+00:00"
+  "updated_at": "2026-12-24T06:48:18+00:00"
 }
