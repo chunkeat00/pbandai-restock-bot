@@ -31,7 +31,7 @@
       "flags": [
         "PRE-ORDER"
       ],
-      "last_seen": "2026-12-25T08:47:36+00:00",
+      "last_seen": "2026-12-25T09:17:38+00:00",
       "present": true,
       "price": "AU$150.00",
       "region": "au",
@@ -79,7 +79,7 @@
       "flags": [
         "PRE-ORDER"
       ],
-      "last_seen": "2026-12-25T08:47:36+00:00",
+      "last_seen": "2026-12-25T09:17:38+00:00",
       "present": true,
       "price": "SG$106.00",
       "region": "sg",
@@ -175,8 +175,8 @@
       "flags": [
         "PRE-ORDER"
       ],
-      "last_seen": "2026-12-25T06:17:39+00:00",
-      "present": false,
+      "last_seen": "2026-12-25T09:17:38+00:00",
+      "present": true,
       "price": "SG$72.00",
       "region": "sg",
       "title": "LUFFY’s ARTCANVAS 1/8 \"Newly Drawn by Eiichiro Oda -ONE PIECE WT100 2nd- Final TOP 30 Characters\"",
@@ -208,5 +208,5 @@
     }
   },
   "schema": 3,
-  "updated_at": "2026-12-25T08:47:36+00:00"
+  "updated_at": "2026-12-25T09:17:39+00:00"
 }
